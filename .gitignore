@@ -1,0 +1,15 @@
+*.pdf
+*.wav
+*.mp3
+user_data.db
+Mental Health Analysis Result.html
+Mental Health Analysis Result_files/
+VTU - Internyet*
+
+static/result/
+
+app.py
+test_genai.py
+handwritting.py
+
+.ipynb_checkpoints/
